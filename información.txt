@@ -1,0 +1,24 @@
+hasta el momento muestra reloj en red, graba en micro sd, presenta presion ,humedad,temperatura
+clave de la escuela uv
+const char* ssid     = "TotalCubo_2.4Gnormal";
+const char* password = "Cub0D3M3M5";
+tiene la libreria bosh con mas calculos adicional a la resitencia de gas, mide co2
+
+Se agrega para leer la libreria serial para leer el PMS5003
+tiene mIC 6814 de tres elementos
+se lee por el pwm en el puerto del pin GPIO15
+tx y rx del PMS5003 en 16 y 17
+en el pin D4 o GPIO4 es el pin para configurar el wifi se activa con cero
+
+Megacable_3E20
+Gc8U6J3YWd
+
+variables a guardar
+writeFile(SD, "/dato.csv", "Fecha ,hora ,PM1.0 ,PM2.5 ,PM10,°C,%,hPa,m,k,IAQ,CO2b,BVOCe,NO2,NH3,CO,CO2a,s,SD,Velocidad \r\n"); 
+
+Se utiliza otro metodo para envio a google sheet los datos que tiene seguridad con un token, se va mejorar la función de reloj
+envia la información de que graba en la memoriamicro sd con true o false
+Se inclute anemometro con funciones aparte
+se pone el sistema para mostrar en pagina y que envie velocidad a la hoja de google
+se intenta corregir el problema del gtm -6 que manda cuando aveces falla la hora de reloj 27 marzo 2025
+se ha hecho un sistema ligero 11 octubre 2025
